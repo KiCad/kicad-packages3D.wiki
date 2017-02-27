@@ -1,4 +1,3 @@
-## A word about Licensing on 3d model files.
 All software components of KiCAD are released under the GNU General
 Public License (GPL) version 2 or later. However, some confusion exists
 about the 3d models distributed in this library. What license do they use? Will GPL 3d models

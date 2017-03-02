@@ -1,4 +1,4 @@
-KiCad 3D Model Library Wiki
+## KiCad 3D Model Library
 
 This library contains 3D model files for rendering and MCAD integration.
 

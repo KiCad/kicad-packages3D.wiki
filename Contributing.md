@@ -1,4 +1,4 @@
-# How to Contribute to KiCad 3d Mode Libraries
+# How to Contribute to KiCad 3d Model Libraries
 
 1. If you don't have one, create an account on [GitHub](https://github.com/join).
 

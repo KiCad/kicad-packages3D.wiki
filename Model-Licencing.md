@@ -8,8 +8,8 @@ versions under the GPL?
 The goal of the KiCAD Project is to provide an open-source EDA Suite
 which may be used for non-commercial as well as commercial projects. Our
 tools are aimed for use by students, hobbyists, educators, consultants,
-and - yes - corporate engineers. We are not interested in exerting any
-control over your designs, or forcing you to reveal proprietary
+and professional engineers. We do not wish to exert any
+control over your designs, or force you to reveal proprietary
 information contained in your designs.
 
 3d models are similar to the font files used in document processing
@@ -19,8 +19,7 @@ KiCAD Project retains a say in how you redistribute the 3d models themselves.
 
 There are three ways a 3d model might be distributed:
 
-  1. As part of a 3d model library, or individually as a .step or .wrl files
-     (i.e. as a 3d model itself).
+  1. As part of a 3d model library, or individually as 3d model files (e.g. a .step or .wrl file)
   2. Embedded in a 3d file generated from your project. (i.e. part of the soft, or editable copy of a design).
   3. The resulting rendering of your project created by using these 3d models (i.e. as
      part of the hard, or non-editable copy of a design).

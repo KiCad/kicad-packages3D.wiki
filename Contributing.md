@@ -1,4 +1,4 @@
-# How to Contribute to KiCad 3d Model Libraries
+# Contributing to KiCad 3D-model libraries
 
 1. If you don't have one, create an account on [GitHub](https://github.com/join).
 
@@ -53,3 +53,10 @@
     1. Create a screenshot.
 
 1. Wait until a librarian approves your work. Discussion and corrections might be needed.
+
+## Contribution of third party models
+
+Contributing to this lib generally requires that the person committing the files is the current license holder. (Easiest way: The contributor created the models.)
+Sometimes it is tempting to contribute models of a third party. (Example a manufacturer supplied model)
+In most cases these models are licensed under an incompatible license.
+To accept such models we need the explicit consent by the current license holder that the models will be licensed under the license of our library. (GPLv3 with symbol exception.)

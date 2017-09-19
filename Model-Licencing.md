@@ -58,7 +58,8 @@ http://www.fsf.org/licensing/licenses/gpl-faq.html#FontException
 Therefore, using this as a template, all 3d models released with KiCAD
 are covered under the GPL with the following exception clause:
 
-"As a special exception, if you create a design which uses this 3d model,
+```
+As a special exception, if you create a design which uses this 3d model,
 and embed this 3d model or unaltered portions of this 3d model into the
 design, this 3d model does not by itself cause the resulting design to
 be covered by the GNU General Public License. This exception does not
@@ -67,6 +68,7 @@ covered by the GNU General Public License. If you modify this
 3d model, you may extend this exception to your version of the
 3d model, but you are not obligated to do so. If you do not
 wish to do so, delete this exception statement from your version."
+```
 
 The idea is that case 1 redistribution is covered under the GPL, but
 distribution of your design (case (2, 3) is exempt from the GPL. This is

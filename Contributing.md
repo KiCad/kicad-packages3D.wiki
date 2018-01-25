@@ -59,4 +59,4 @@
 Contributing to this lib generally requires that the person committing the files is the current license holder. (Easiest way: The contributor created the models.)
 Sometimes it is tempting to contribute models of a third party. (Example a manufacturer supplied model)
 In most cases these models are licensed under an incompatible license.
-To accept such models we need the explicit consent by the current license holder that the models will be licensed under the license of our library. (GPLv3 with symbol exception.)
+To accept such models we need the explicit consent by the current license holder that the models will be licensed under the license of our library. (Creative commons with symbol exception. See license file)
